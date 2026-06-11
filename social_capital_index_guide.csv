@@ -1,0 +1,47 @@
+﻿,,Metric
+1,Civic Engagement,Civic Engagement
+1.1,ce-vt,1. Voter turnout.
+1.2,cv-pm,2. Resident attendance at public meetings.
+1.3,ce-ao,3. Funds received by advocacy organizations.
+2,Social Trust,Social Trust
+2.1,st-fc,1. Convictions for fraud
+2.2,st-fc trust,2. Penalties for breach of trust
+2.3,st-fcc,3. Public corruption convictions
+2.4,st-vc,4. Violent crime rates
+3,Community Life,Community Life
+3.1,cl-don,1. Charitable donations.
+3.2,cl-vol,2. Volunteering.
+3.3,cl-np,3. Neighborhood participation.
+3.4,cl-rel,4. Religious participation.
+3.6,cl-npo,5. Non-professional organizations funding effort.
+3.7,cl-porg,6. Professional associations funding effort.
+3.8,cl-tfn,7. Spending time with friends and neighbors.
+3.9,cl-ta,8. Spending time alone.
+4,Family Health,Family Health
+4.1,fh-uw,2. Share of births to married women.
+4.2,fh-ma,1. Share of adults aged 35 to 64 who are currently married.
+4.3,fh-spf,3. Number of adults per household.
+4.4,fh-read,4. Share of children aged five and under who are read to every day.
+4.6,fh-ed,5. Time spent on electronic devices by children from 6 to 17.
+4.7,fh-eat,6. Share of families eating a meal together daily.
+4.7,fh-time,"7. Time spent with family while eating, exercising, or socializing."
+5,Social Cohesion,Social Cohesion
+5.1,sc-mid,1. Middle-class strength.
+5.2,sc-eng-a,3. Limited English language proficiency among adults.
+5.3,sc-eng-c,2. Limited English language proficiency among children.
+5.4,sc-born,4. Population born in-state.
+6,Future Generations,Future Focus
+6.1,fg-play,1. Parks and recreation funding effort.
+6.2,fg-sch,2. Public school funding effort.
+6.3,fg-br,3. Birth rate.
+6.4,fg-yorg,4. Youth organization funding effort.
+7,Social Mobility,Social Mobility
+7.1,sm-grad,1. Post-secondary attainment.
+7.2,sm-hr,2. Homeownership levels.
+7.3,sm-em,3. The extent to which people are earning more than their parents did.
+7.4,sm-neet,4. The proportion of unengaged youth.
+8,Total,Total Social Capital Index
+,,
+,,
+,Index Score,"This is the index score based on the data, indexed to the 2016 data. See methodolgy in report for full details"
+,Raw Data,"This is the actual data - the actual rate or dollars per thousand, minuites per day, etc. See methodolgy in report for full details."
